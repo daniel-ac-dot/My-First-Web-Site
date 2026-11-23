@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #2A0048;
+    color: #ffff;
+}
+
+header{
+    background-color: #FF0000;
+
+}
+
+nav{
+    background-color: #D50048;
+}
+
+main{
+    background-color: #A90072;
+}
+
+section{
+    background-color: #800080;
+}
+
+aside{
+    background-color: #560072;
+}
+
+footer{
+    background-color: #2A0048;
+}
+
+.altura{
+    height: 200px;
+}
